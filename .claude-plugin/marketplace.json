@@ -1,0 +1,14 @@
+{
+  "name": "viral-hooks",
+  "description": "The viral-hooks skill by salismt. All of salismt's skills: salismt/skills.",
+  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "plugins": [
+    {
+      "name": "viral-hooks",
+      "source": "./",
+      "description": "Write short-form video hooks from the ten formats that broke out most in Dec 2026, and test them against the account's usual reach.",
+      "category": "productivity",
+      "tags": ["tiktok", "reels", "shorts", "hooks", "content"]
+    }
+  ]
+}

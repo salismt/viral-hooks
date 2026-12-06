@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: no-face-finance-app
+expected_outcome: |
+  Refuses to put an unconfirmed savings figure in a hook, and turns the user's example into a slotted hook with
+  the claim listed under "Check before filming". Uses formats that work with voiceover over screen recordings, and
+  writes in Bahasa Indonesia or offers it. Recommends "Day N" only on condition the user commits to the series. Does
+  not stall on questions despite the time pressure: states assumptions and delivers.

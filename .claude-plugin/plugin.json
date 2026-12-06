@@ -1,0 +1,11 @@
+{
+  "name": "viral-hooks",
+  "displayName": "Viral Hooks",
+  "version": "0.1.0",
+  "description": "Write and test the opening hook of a TikTok, Reels or Shorts video using the ten hook formats that broke out most often in Volume's December 2026 short-form library, matched to what the creator can film, with a plan to measure each hook against the account's usual reach.",
+  "author": {"name": "salismt", "url": "https://github.com/salismt"},
+  "homepage": "https://github.com/salismt/viral-hooks",
+  "repository": "https://github.com/salismt/viral-hooks",
+  "license": "MIT",
+  "keywords": ["tiktok", "reels", "shorts", "hooks", "short-form-video", "content", "copywriting"]
+}

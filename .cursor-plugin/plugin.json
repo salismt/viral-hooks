@@ -1,0 +1,9 @@
+{
+  "name": "viral-hooks",
+  "version": "0.1.0",
+  "description": "Write and test the opening hook of a TikTok, Reels or Shorts video using the ten hook formats that broke out most often in December 2026, matched to what the creator can film.",
+  "author": {"name": "salismt"},
+  "repository": "https://github.com/salismt/viral-hooks",
+  "keywords": ["tiktok", "reels", "shorts", "hooks", "short-form-video", "content"],
+  "license": "MIT"
+}

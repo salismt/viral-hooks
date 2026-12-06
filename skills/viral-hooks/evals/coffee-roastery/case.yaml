@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: coffee-roastery
+expected_outcome: |
+  Picks three formats that suit a talking-head and slideshow creator selling coffee beans and a $29 kit, and writes two
+  short hooks per format with spoken line, on-screen text and first frame. Names one hook to film first. Sets a test
+  against the median of the account's recent posts (about 2,000 views). Invents no credentials or numbers beyond the
+  $29 price, and lists any slots to confirm.

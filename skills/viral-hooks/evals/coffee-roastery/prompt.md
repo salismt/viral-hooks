@@ -1,0 +1,1 @@
+I run a TikTok and Instagram Reels account for a small coffee roastery in Bandung. We sell beans and a $29 pour-over starter kit. I film myself talking to camera, and sometimes do slideshows. Our videos get about 2,000 views. Write me hooks for my next videos so they go viral.
